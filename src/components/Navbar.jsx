@@ -23,7 +23,38 @@ const Navbar = () => {
     {
       label: "Consulting Services",
       items: [
-        { label: "Technical Services" },
+        { label: "Technical Services",
+          items:[
+           {
+              label: "Artifical Intelligence"
+              // command: () => navigate("/product"),
+            },
+            {
+              label: "Cyber Security"
+              // command: () => navigate("/product"),
+            },
+            {
+              label: "IOT"
+              // command: () => navigate("/product"),
+            },
+            {
+              label: "Embedded"
+              // command: () => navigate("/product"),
+            },
+            {
+              label: "Data Science"
+              // command: () => navigate("/product"),
+            },
+            {
+              label: "Cloud Computing"
+              // command: () => navigate("/product"),
+            },
+            {
+              label: "SaaS"
+              // command: () => navigate("/product"),
+            },
+          ]
+        },
         { label: "Management Services" },
         { label: "Placement Services" },
         { label: "Legal Services" },
