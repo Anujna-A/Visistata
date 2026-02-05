@@ -90,13 +90,15 @@ const Navbar = () => {
     <nav className="navbar">
       {/* LEFT: Logo */}
       <Link to="/" className="logo-link">
-        <img src={logo1} height={48} alt="Visistata Logo" />
+        <img src={logo1} height={60} alt="Visistata Logo" />
       </Link>
 
       {/* CENTER: Brand */}
-      <span className="brand-name" onClick={() => navigate("/")}>
-        Visistata
-      </span>
+        <span className="brand-name"
+          style={{ color: "#F58220",fontSize: "25px", cursor: "pointer"}}
+          onClick={() => navigate("/")}>
+            Visistata         
+          </span>
 
       {/* RIGHT: Menu */}
       <StyledMenubar model={items} />
