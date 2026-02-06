@@ -55,7 +55,7 @@ const Navbar = () => {
             },
           ]
         },
-        { label: "Management Services" },
+        { label: "Management Service" },
         { label: "Placement Services" },
         { label: "Legal Services" },
         { label: "GCC / Startup Mentorship" },
