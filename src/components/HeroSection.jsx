@@ -7,23 +7,23 @@ function HeroSection() {
     <div className="md:py-0 sm:py-2 w-12">
       <div className="grid col-10 m-auto gap-12">
         <section className="hero col-12 md:col-6">
-          <h1 className="text-6xl space-grotesk">Empowering Careers Through Technology.</h1>
+          <h1 className="text-6xl space-grotesk">Empowering the Future Through Innovation & Technology</h1>
           <p className="text-xl text-muted-foreground">
-            Visistata provides career-focused training in software development
-            and quality assurance. Our expert-led courses are designed to equip
-            you with the practical skills needed to excel in the tech industry.
+            Enriching the technology landscape through innovative products, driving product development
+             and empowering organizations to transition to future technologies.<br />
+             We help build, upgrade and transform businesses for the next generation of digital excellence.
           </p>
           <div className="flex gap-2">
-            <StyledPrimaryButton
+            {/* <StyledPrimaryButton
               onClick={() => navigate("/courses")}
               label="Explore Courses"
               icon="pi pi-check"
               iconPos="right"
-            />
-            <StyledOutlineButton onClick={() => navigate("/contact")}>
+            /> */}
+            {/* <StyledOutlineButton onClick={() => navigate("/contact")}>
               {" "}
               Get in touch
-            </StyledOutlineButton>
+            </StyledOutlineButton> */}
           </div>
         </section>
         <section className="col-12 md:col-6">

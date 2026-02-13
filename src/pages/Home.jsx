@@ -27,11 +27,11 @@ function Home() {
         <HeroSection />
       </Suspense>
 
-      <Suspense fallback={<Loader />}>
+      {/* <Suspense fallback={<Loader />}>
         <StyledColoredDiv>
           <FeaturedCourses />
         </StyledColoredDiv>
-      </Suspense>
+      </Suspense> */}
 
       <Suspense fallback={null}>
         {" "}

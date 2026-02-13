@@ -2,30 +2,24 @@ import { Link, useNavigate } from "react-router-dom";
 import "../styles/navbar.css";
 
 import { StyledMenubar } from "./styled-components";
-import logo1 from "../assets/visistata_logo.png";
+// import logo1 from "../assets/visistata_logo.png";
 import { downloadBrochure } from "./utils";
 
 const Navbar = () => {
   const navigate = useNavigate();
-
+  
   const items = [
     { label: "Home", command: () => navigate("/") },
-    { label: "Courses", command: () => navigate("/courses") },
-    {
-      label: "Products",
-      items: [
-        { label: "Artificial Intelligence" },
-        { label: "Cyber Security" },
-        { label: "SaaS" },
-      ],
-    },
-    { label: "Training Services", command: () => navigate("/training-services") },
+    // { label: "Courses", command: () => navigate("/courses") },
+
+    { label: "About Us", command: () => navigate("/about") },
     {
       label: "Consulting Services",
       items: [
-        { label: "Technical Services",
-          items:[
-           {
+        {
+          label: "Technical Services",
+          items: [
+            {
               label: "Artifical Intelligence"
               // command: () => navigate("/product"),
             },
@@ -61,49 +55,77 @@ const Navbar = () => {
         { label: "GCC / Startup Mentorship" },
       ],
     },
-    { label: "Contact", command: () => navigate("/contact") },
     {
-      label: "Download Brochure",
+      label: "Products",
       items: [
-        {
-          label: "MERN Full Stack",
-          command: () =>
-            downloadBrochure(
-              "/brochures/mern-full-stack.xlsx",
-              "MERN-Full-Stack-Brochure.xlsx"
-            ),
-        },
-        {
-          label: "Python Full Stack",
-          command: () =>
-            downloadBrochure(
-              "/brochures/python-full-stack.xlsx",
-              "Python-Full-Stack-Brochure.xlsx"
-            ),
-        },
+        { label: "Artificial Intelligence" },
+        { label: "Cyber Security" },
+        { label: "SaaS" },
       ],
     },
-    { label: "About Us", command: () => navigate("/about") },
+    {
+      label: "Training Services",
+      // command: () => navigate("/training-services")
+      items: [
+        { label: "Regular Courses", command: () => navigate("/courses") },
+        { label: "Corporate Courses" },
+        { label: "Internship & Projects" },
+        { label: "Skill development", 
+          items: [
+        { label: "Universities" },
+        { label: "Center of Excellence" },
+        { label: "Colleges" },
+        { label: "Schools" },
+      ],
+    },
+      ],
+
+    },
+    
+    { label: "Contact", command: () => navigate("/contact") },
+    // {
+    //   label: "Download Brochure",
+    //   items: [
+    //     {
+    //       label: "MERN Full Stack",
+    //       command: () =>
+    //         downloadBrochure(
+    //           "/brochures/mern-full-stack.xlsx",
+    //           "MERN-Full-Stack-Brochure.xlsx"
+    //         ),
+    //     },
+    //     {
+    //       label: "Python Full Stack",
+    //       command: () =>
+    //         downloadBrochure(
+    //           "/brochures/python-full-stack.xlsx",
+    //           "Python-Full-Stack-Brochure.xlsx"
+    //         ),
+    //     },
+    //   ],
+    // },
+    
   ];
+  
 
   return (
-    <nav className="navbar">
-      {/* LEFT: Logo */}
-      <Link to="/" className="logo-link">
-        <img src={logo1} height={60} alt="Visistata Logo" />
-      </Link>
+  <nav className="navbar">
 
-      {/* CENTER: Brand */}
-        <span className="brand-name"
-          style={{ color: "#F58220",fontSize: "25px", cursor: "pointer"}}
-          onClick={() => navigate("/")}>
-            Visistata         
-          </span>
+    {/* Brand */}
+    <span
+      className="brand-name"
+      onClick={() => navigate("/")}
+    >
+      Viśiṣṭatā
+    </span>
 
-      {/* RIGHT: Menu */}
-      <StyledMenubar model={items} />
-    </nav>
-  );
+    {/* Menu */}
+    <StyledMenubar model={items} />
+
+  </nav>
+);
+
+
 };
 
 export default Navbar;

@@ -98,12 +98,12 @@ const Courses = () => {
                     {service.title}
                   </div>
                   <p className="text-muted-foreground">{service.description}</p>
-                  <StyledPrimaryButton
+                  {/* <StyledPrimaryButton
                     className="w-full mt-3"
-                    label="View Details"
+                    // label="View Details"
                     icon="pi pi-arrow-right"
                     iconPos="right"
-                  />
+                  /> */}
                 </div>
               </StyledColoredDiv>
             </div>

@@ -15,18 +15,19 @@ function About() {
               About Visistata
             </h1>
             <p className="mb-3 text-muted-foreground">
-              Visistata Software Training & Development Services was founded
-              with a simple mission: to bridge the gap between aspiring IT
-              professionals and their dream careers. We saw a need for
-              high-quality, practical, and affordable online education that
-              directly addresses the skills employers are looking for.
+              At Visistata, we are committed to enriching the technology landscape through, 
+              strategic consulting solutions, innovative products and future-focused trainings. 
+              Our mission is to empower enterprises and startups to adapt, 
+              evolve and thrive in an ever-changing digital world.
+            </p>
+            <p className="mb-3 text-muted-foreground">
+             We are specialized in building intelligent digital products, guiding organizations toward 
+             modern technology adoption and delivering industry-relevant training programs.
+              Visistata serves as a trusted partner in technological growth.
             </p>
             <p className="text-muted-foreground">
-              Our team of industry experts and passionate educators is dedicated
-              to creating courses that are not only informative but also
-              engaging and career-focused. We believe in learning by doing, and
-              our curriculum is packed with real-world projects and hands-on
-              exercises.
+             Through our expertise in advanced development, emerging technologies and business consulting, 
+             we help shape high-performing organizations.
             </p>
           </section>
         </div>
